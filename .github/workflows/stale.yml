@@ -1,0 +1,24 @@
+# Watchdog (26 Nov 2026): if no Good news pick has reached goodnews.json by mid-morning Michigan time,
+# open an issue (GitHub emails the owner). Independent of the daily Claude task.
+name: Good news watchdog
+on:
+  schedule: [{cron: "0 14 * * *"}]
+  workflow_dispatch: {}
+permissions: {issues: write, contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is today's pick there?
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          d=$(python3 -c 'import json;print(json.load(open("goodnews.json"))[0]["d"])')
+          today=$(TZ=America/Detroit date +%F)
+          echo "newest pick: $d, today: $today"
+          if [[ "$d" < "$today" ]]; then
+            t="Good news stale since $d"
+            if ! gh issue list --state open --search "$t in:title" --json number --jq '.[0].number' | grep -q .; then
+              gh issue create --title "$t" --body "No Good news pick has reached goodnews.json since $d. Open the latest run of the 'Good news from the valley' scheduled task to see why."
+            fi
+          fi
