@@ -1,5 +1,70 @@
 [
  {
+  "d": "2026-12-06",
+  "r": "valley",
+  "town": "Goshen",
+  "ll": [
+   41.58,
+   -85.84
+  ],
+  "t": "Rain Can't Dim Goshen's Hometown Holiday",
+  "s": "Downtown Goshen lit its community tree at Main and Washington streets on Friday night, with young performers from Phoenix Performing Arts, free photos with Santa at Fables Books and Goshen College ballplayers handing out candles. Light rain could not keep people away, and the First Fridays series that hosts the night turns 20 in 2027.",
+  "o": "ABC57",
+  "u": "https://www.abc57.com/news/rain-cant-dim-goshens-hometown-holiday"
+ },
+ {
+  "d": "2026-12-06",
+  "r": "midwest",
+  "town": "Lawrenceburg",
+  "ll": [
+   39.09,
+   -84.85
+  ],
+  "t": "Greater Cincinnati communities welcome Christmas season with slate of events",
+  "s": "Lawrenceburg, Indiana, leads the river towns into the season with its Winter Wonderland: a parade, tree lighting, ice carving, train rides and Santa photos in Newtown Park. Santa and Mrs. Claus pass through Saint Bernard on the way, and Taylor Mill has set up a special mailbox for letters to the North Pole.",
+  "o": "Local 12 (WKRC)",
+  "u": "https://local12.com/news/local/cincinnati-communities-welcome-christmas-season-with-slate-events-holiday-holidays-lawrenceburg-indiana"
+ },
+ {
+  "d": "2026-12-06",
+  "r": "northeast",
+  "town": "Boston",
+  "ll": [
+   42.36,
+   -71.06
+  ],
+  "t": "Boston Public Schools get 25 new murals from artists around the globe",
+  "s": "A three-year city project called A Canvas of Culture is putting 25 murals and artworks into 16 Boston public schools, half of them by Greater Boston artists. The last piece, at Sarah Roberts Elementary in Roslindale, is due next spring.",
+  "o": "WBUR",
+  "u": "https://www.wbur.org/news/2026/12/03/boston-public-schools-get-25-new-murals-from-artists-around-the-globe"
+ },
+ {
+  "d": "2026-12-06",
+  "r": "south",
+  "town": "Atlanta",
+  "ll": [
+   33.75,
+   -84.39
+  ],
+  "t": "Metro Atlanta beekeepers heading to Vatican for special blessing from Pope Leo",
+  "s": "About ten beekeepers from the Metro Atlanta Beekeepers Association are travelling to Rome to join keepers from around the world for a blessing from Pope Leo. They hope the trip draws attention to pollinators, which help a third of the world's food crops, and to the mites that threaten hives.",
+  "o": "WSB-TV",
+  "u": "https://www.wsbtv.com/news/local/atlanta/metro-atlanta-beekeepers-heading-vatican-special-blessing-pope-leo/PP6IQW2QSBGXNLANKTVCZGPET4/"
+ },
+ {
+  "d": "2026-12-06",
+  "r": "west",
+  "town": "Glendale",
+  "ll": [
+   33.55,
+   -112.19
+  ],
+  "t": "High school band marches nearly a mile to share music with Glendale youth",
+  "s": "The Apollo High School Hawks Marching Band played its way almost a mile through the neighborhood to Horizon School in Glendale, Arizona. There the band performed all across campus for younger students, who watched wide-eyed.",
+  "o": "azfamily (3TV/CBS 5)",
+  "u": "https://www.azfamily.com/2026/12/04/high-school-band-marches-nearly-mile-share-music-with-glendale-youth/"
+ },
+ {
   "d": "2026-11-14",
   "town": "Elkhart",
   "t": "Annual Veterans Day recognition program hosted by West Side Middle School",
