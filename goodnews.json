@@ -1,5 +1,70 @@
 [
  {
+  "d": "2026-12-07",
+  "r": "valley",
+  "town": "Niles",
+  "ll": [
+   41.83,
+   -86.25
+  ],
+  "t": "Niles Scream Park raises over $149K for Michiana groups",
+  "s": "Niles Scream Park's haunted attractions turned into a big boost for more than 70 area groups this season, including youth programs, school projects and six college scholarships. Over about 30 years the park's giving has passed $3 million, powered by hundreds of volunteers.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/2026/12/02/niles-scream-park-raises-over-149k-michiana-groups/"
+ },
+ {
+  "d": "2026-12-07",
+  "r": "midwest",
+  "town": "Omaha",
+  "ll": [
+   41.26,
+   -95.93
+  ],
+  "t": "Nebraska Diaper Bank aims to boost diaper donations this season with 'Angel Drop Spots'",
+  "s": "For the holidays the Nebraska Diaper Bank has renamed its dozen Omaha-area drop-off bins as Angel Drop Spots to spread the word about families who struggle to afford diapers. Donors can also scan a code on a bin to give money, which stretches further because the bank buys in bulk.",
+  "o": "KETV",
+  "u": "https://www.ketv.com/article/omaha-nebraska-diaper-bank-angel-drop-spots/74624348"
+ },
+ {
+  "d": "2026-12-07",
+  "r": "northeast",
+  "town": "New Haven",
+  "ll": [
+   41.31,
+   -72.92
+  ],
+  "t": "New Haven church collects gifts for teens, sleeping bags for people in need",
+  "s": "For nearly ten years a New Haven church has given gift cards to teenagers through its Christmas to Remember effort, and it is again hoping to gather 100 cards before Dec. 19. Last year the same congregation also collected and handed out more than 260 sleeping bags for people without homes.",
+  "o": "WFSB",
+  "u": "https://www.wfsb.com/2026/12/02/new-haven-church-collects-gifts-teens-sleeping-bags-people-need/"
+ },
+ {
+  "d": "2026-12-07",
+  "r": "south",
+  "town": "Henrico",
+  "ll": [
+   37.55,
+   -77.4
+  ],
+  "t": "Cameron surprises volunteers helping children in the court system for Month of Giving",
+  "s": "As part of its Month of Giving, a Richmond TV reporter surprised two Henrico CASA volunteers, who speak up for children entering the court system. The group has raised nearly half a million dollars over five years, with one top fundraiser bringing in about $60,000 of it.",
+  "o": "WTVR CBS 6",
+  "u": "https://www.wtvr.com/cbs-6-gives/henrico-casa-month-of-giving-dec-4-2026"
+ },
+ {
+  "d": "2026-12-07",
+  "r": "west",
+  "town": "Idaho Falls",
+  "ll": [
+   43.49,
+   -112.04
+  ],
+  "t": "Idaho Falls Chanukah celebration brings a message of hope, faith and light",
+  "s": "Idaho Falls is getting ready for its fifth community Chanukah celebration, a free evening led by Rabbi Ari Lifshitz and open to everyone who registers. It is part of an eight-night festival across Idaho, and at least 200 people came last year.",
+  "o": "East Idaho News",
+  "u": "https://eastidahonews.com/2026/12/idaho-falls-chanukah-celebration-brings-a-message-of-hope-faith-and-light"
+ },
+ {
   "d": "2026-12-06",
   "r": "valley",
   "town": "Goshen",
