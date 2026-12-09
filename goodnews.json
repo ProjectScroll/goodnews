@@ -1,5 +1,70 @@
 [
  {
+  "d": "2026-12-09",
+  "r": "valley",
+  "town": "Notre Dame",
+  "ll": [
+   41.7,
+   -86.24
+  ],
+  "t": "Dustin's Place receives $15K grant from Notre Dame",
+  "s": "A Notre Dame class on philanthropy picked Dustin's Place, a Michiana nonprofit where people support each other through grief, to receive a $15,000 grant. The money will help the group keep working with children and families after a loved one has died.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/2026/12/09/dustins-place-receives-15k-grant-notre-dame/"
+ },
+ {
+  "d": "2026-12-09",
+  "r": "midwest",
+  "town": "Sturtevant",
+  "ll": [
+   42.7,
+   -87.9
+  ],
+  "t": "CPKC Holiday Train arrives in Wisconsin Tuesday; where and when to see it",
+  "s": "A lighted holiday train with live music is rolling through Wisconsin this week, stopping in towns from Sturtevant to La Crosse. Every stop collects donations for local food banks, and the tour has gathered millions of pounds of food since 1999.",
+  "o": "FOX6 News Milwaukee",
+  "u": "https://www.fox6now.com/news/2026-holiday-train-schedule-wisconsin-tuesday"
+ },
+ {
+  "d": "2026-12-09",
+  "r": "northeast",
+  "town": "Philadelphia",
+  "ll": [
+   39.95,
+   -75.17
+  ],
+  "t": "‘An actual winter wonderland’: Neighbors create holiday magic with ‘Miracle on 13th Street’",
+  "s": "Neighbors on one South Philadelphia block have turned their rowhouses into a walk-through light show, with a different character on every home. It grew out of a family block party about twenty years ago and now draws visitors from far away.",
+  "o": "FOX19 (WPVI via CNN Newsource)",
+  "u": "https://www.fox19.com/2026/12/07/an-actual-winter-wonderland-neighbors-create-holiday-magic-with-miracle-13th-street/"
+ },
+ {
+  "d": "2026-12-09",
+  "r": "south",
+  "town": "Pass Christian",
+  "ll": [
+   30.32,
+   -89.25
+  ],
+  "t": "Pineville Panther Express toy collection gathers Christmas gifts for 46 students",
+  "s": "A Southern Miss social work student led her school's second annual toy drive at Pineville Elementary, backed by staff, a women's group and local groups. Every child who turned in a wish list is sponsored, and the gifts go out Thursday.",
+  "o": "WLOX",
+  "u": "https://www.wlox.com/2026/12/09/pineville-panther-express-toy-collection-gathers-christmas-gifts-46-students/"
+ },
+ {
+  "d": "2026-12-09",
+  "r": "west",
+  "town": "Salt Lake City",
+  "ll": [
+   40.76,
+   -111.89
+  ],
+  "t": "Free Christmas gift shop gives Utah veterans a chance to shop for their families",
+  "s": "At the Salt Lake City VA medical center, volunteers set up a free holiday shop where each veteran could pick up to five gifts for family and themselves. One volunteer family has helped run the event for 17 years.",
+  "o": "KSL",
+  "u": "https://www.ksl.com/article/51650631/free-christmas-gift-shop-gives-utah-veterans-a-chance-to-shop-for-their-families"
+ },
+ {
   "d": "2026-12-07",
   "r": "valley",
   "town": "Niles",
