@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-10",
+  "r": "valley",
+  "town": "Elkhart",
+  "ll": [
+   41.68,
+   -85.98
+  ],
+  "t": "Ruthmere holiday tours bring a 'Kaleidoscope Christmas' to Elkhart",
+  "s": "Elkhart's Ruthmere Mansion and the Havilah Beardsley House are dressed in colorful holiday decorations for this season's tours. The tours run through December 30, a cheerful way to see two historic homes in festive style.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/video/2026/12/09/ruthmere-holiday-tours-bring-kaleidoscope-christmas-elkhart/"
+ },
+ {
+  "d": "2026-12-10",
+  "r": "midwest",
+  "town": "Davenport",
+  "ll": [
+   41.52,
+   -90.58
+  ],
+  "t": "Iowa teen continues toy drive event; seeking donations of Lego sets",
+  "s": "For the third year, Davenport teenager Brayden Mildren is turning his thousands-of-lights holiday display into a collection point for Lego sets. The sets will go to children at the Iowa City Center for Disabilities and Development, because he just wants the kids to smile.",
+  "o": "KWWL",
+  "u": "https://www.kwwl.com/news/iowa-teen-continues-toy-drive-event-seeking-donations-of-lego-sets/article_7a9388c2-e3ea-4b36-baca-cb369f1e9bb7.html"
+ },
+ {
+  "d": "2026-12-10",
+  "r": "northeast",
+  "town": "Bennington VT",
+  "ll": [
+   42.88,
+   -73.2
+  ],
+  "t": "County comes together to spread holiday cheer",
+  "s": "Across Bennington County, residents, businesses and groups are gathering toys and donations so local children in need have gifts this season. Toys for Tots drop-off sites are open through December 15, and the sheriff's Secret Santa program is raising money for toys and food baskets.",
+  "o": "Manchester Journal",
+  "u": "https://manchesterjournal.com/local-news/county-comes-together-to-spread-holiday-cheer/5695258"
+ },
+ {
+  "d": "2026-12-10",
+  "r": "south",
+  "town": "Nashville",
+  "ll": [
+   36.16,
+   -86.78
+  ],
+  "t": "Salvation Army collects toys for kids during annual Field of Toys for Christmas",
+  "s": "At Titans Stadium, the Salvation Army gathered hundreds of donated toys for Middle Tennessee children who weren't picked from the Angel Trees. A local credit union pitched in by delivering two SUVs packed with gifts.",
+  "o": "WSMV",
+  "u": "https://www.wsmv.com/2026/12/08/salvation-army-collects-toys-kids-during-annual-field-toys-christmas/"
+ },
+ {
+  "d": "2026-12-10",
+  "r": "west",
+  "town": "Salt Lake City",
+  "ll": [
+   40.76,
+   -111.89
+  ],
+  "t": "Utah shatters fall precipitation record, nearly wipes out severe drought in a season",
+  "s": "Utah just had its wettest fall since records began in 1895, and severe drought shrank from covering most of the state to about five percent. Reservoirs rose and Lake Powell gained more than 23 feet.",
+  "o": "KSL",
+  "u": "https://ksl.com/article/51650599/utahs-shatters-fall-precipitation-record-nearly-wipes-out-severe-drought-in-a-season"
+ },
+ {
+  "d": "2026-12-10",
+  "r": "nation",
+  "town": "New Middletown OH",
+  "ll": [
+   40.96,
+   -80.57
+  ],
+  "t": "Visually impaired student in Springfield receives life changing gift",
+  "s": "The New Middletown Lions Club surprised a Springfield High School sophomore with an AI-powered camera that clips onto her glasses and reads printed text aloud. The club arranged the gift after a teacher reached out, and her family was stunned and grateful.",
+  "o": "WKBN (via Yahoo News)",
+  "u": "https://www.yahoo.com/news/articles/visually-impaired-student-springfield-receives-000916528.html"
+ },
+ {
   "d": "2026-12-09",
   "r": "valley",
   "town": "Notre Dame",
