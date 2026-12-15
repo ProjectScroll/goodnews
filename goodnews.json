@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-15",
+  "r": "valley",
+  "town": "Elkhart",
+  "ll": [
+   41.68,
+   -85.98
+  ],
+  "t": "Tolson Center in Elkhart to host free Christmas Posada",
+  "s": "The Tolson Center for Community Excellence is holding its fifth annual free Posada on Friday, Dec. 18, with food, music, games and crafts. The goal is simple: every child leaves with a toy and every family gets a hot meal.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/2026/12/14/tolson-center-elkhart-host-free-christmas-posada/"
+ },
+ {
+  "d": "2026-12-15",
+  "r": "midwest",
+  "town": "Hartford MI",
+  "ll": [
+   42.21,
+   -86.17
+  ],
+  "t": "Hartford Police Department, Reserves toy giveaway marks 23 years of holiday cheer",
+  "s": "For the 23rd year, Hartford's police and police reserves handed out free toys to families, paid for by local stores and residents. This year Toys for Tots joined in for the first time.",
+  "o": "WWMT News Channel 3",
+  "u": "https://wwmt.com/newsletter-daily/hartford-police-department-reserves-toy-giveaway-23-years-holiday-cheer-gifts-children-community-van-buren-county-west-michigan"
+ },
+ {
+  "d": "2026-12-15",
+  "r": "northeast",
+  "town": "New Britain CT",
+  "ll": [
+   41.67,
+   -72.78
+  ],
+  "t": "Community Announcement: Veterans Inc., Ocean State Job Lot Provided Coats and Toys to Connecticut Veteran Families at Annual Coat & Holiday Gift Project",
+  "s": "Veterans Inc. and Ocean State Job Lot gave thousands of winter coats and toys to veteran families at six New England sites, including New Britain. More than 2,500 veterans and family members were served.",
+  "o": "New Britain Progressive",
+  "u": "https://newbritainprogressive.com/2026/12/14/community-announcement-veterans-inc-ocean-state-job-lot-provided-coats-and-toys-to-connecticut-veteran-families-at-annual-coat-holiday-gift-project/"
+ },
+ {
+  "d": "2026-12-15",
+  "r": "south",
+  "town": "Greeneville TN",
+  "ll": [
+   36.16,
+   -82.83
+  ],
+  "t": "Tennessee fan delivers $21,000 in gifts to Iowa children's hospital ahead of playoff game",
+  "s": "James Dean, a lifelong Tennessee fan from Greeneville, turned donations into gifts for young patients at the Iowa children's hospital in Iowa City, days before the two teams meet in a playoff game. His next drive is already nearly funded for a Knoxville children's hospital.",
+  "o": "WVLT",
+  "u": "https://wvlt.tv/2026/12/15/tennessee-fan-delivers-21000-gifts-iowa-childrens-hospital-ahead-playoff-game"
+ },
+ {
+  "d": "2026-12-15",
+  "r": "west",
+  "town": "Reno",
+  "ll": [
+   39.53,
+   -119.81
+  ],
+  "t": "34th annual Share Your Christmas wraps up with thousands of pounds of food and generous donations",
+  "s": "Northern Nevada's one-day Share Your Christmas drive gathered more than 120,000 pounds of food and over $338,000 for the Food Bank of Northern Nevada. That adds up to roughly 772,000 meals for neighbors in need.",
+  "o": "2 News Nevada (KTVN)",
+  "u": "https://www.2news.com/news/local/34th-annual-share-your-christmas-wraps-up-with-thousands-of-pounds-of-food-and-generous/article_16d76470-5a47-44cf-a4c8-770323b77092.html"
+ },
+ {
+  "d": "2026-12-15",
+  "r": "nation",
+  "town": "Agoura Hills CA",
+  "ll": [
+   34.14,
+   -118.76
+  ],
+  "t": "California Opens World's Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions",
+  "s": "The Wallis Annenberg Wildlife Crossing now arches over ten lanes of Highway 101 near Los Angeles, linking the Santa Monica Mountains to wild land to the north. Coyotes were already using it before the opening, and mountain lions are the animals it was built to help.",
+  "o": "Good News Network",
+  "u": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/"
+ },
+ {
   "d": "2026-12-11",
   "r": "valley",
   "town": "Elkhart",
