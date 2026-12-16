@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-16",
+  "r": "valley",
+  "town": "South Bend",
+  "ll": [
+   41.68,
+   -86.25
+  ],
+  "t": "Martin's Super Markets, Miller Poultry donate 14,000 pounds of chicken to food bank",
+  "s": "Martin's Super Markets teamed up with Goshen-based Miller Poultry to give the Food Bank of Northern Indiana 14,000 pounds of chicken. Because chicken is pricey and versatile, the food bank says it will go a long way at local pantries this holiday season.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/2026/12/15/martins-super-markets-miller-poultry-donate-14000-pounds-chicken-food-bank/"
+ },
+ {
+  "d": "2026-12-16",
+  "r": "midwest",
+  "town": "Rochester MN",
+  "ll": [
+   44.02,
+   -92.47
+  ],
+  "t": "Operation One More delivers food to more than 300 Rochester families",
+  "s": "A volunteer effort called Operation One More delivered food to more than 300 families in Rochester, Minnesota, just ahead of the holidays. Neighbors helping neighbors put meals on hundreds of tables.",
+  "o": "KTTC",
+  "u": "https://www.kttc.com/video/2026/12/13/operation-one-more-delivers-food-more-than-300-rochester-families/"
+ },
+ {
+  "d": "2026-12-16",
+  "r": "northeast",
+  "town": "Newburgh NY",
+  "ll": [
+   41.5,
+   -74.01
+  ],
+  "t": "Washington's Headquarters reopens after $1.2 million restoration",
+  "s": "The 18th-century Hasbrouck House, where George Washington based his army, has reopened after a $1.2 million preservation project that fixed drainage and water problems and repaired masonry, chimneys and a room used by his aides. The 1910 museum building next door was improved too, helped by a federal grant tied to the nation's 250th anniversary.",
+  "o": "Mid-Hudson News",
+  "u": "https://midhudsonnews.com/2026/12/13/washingtons-headquarters-reopens-after-1-2-million-restoration/"
+ },
+ {
+  "d": "2026-12-16",
+  "r": "south",
+  "town": "Montgomery AL",
+  "ll": [
+   32.38,
+   -86.31
+  ],
+  "t": "Project Hope Spreads Christmas Cheer to Montgomery Families",
+  "s": "Freewill Missionary Baptist Church held its annual Project Hope outreach, letting parents shop for their children's Christmas gifts at no cost. Dozens of volunteers gift-wrapped the presents in a festive setting.",
+  "o": "WAKA 8",
+  "u": "https://www.waka.com/2026/12/15/project-hope-spreads-christmas-cheer-to-montgomery-families/"
+ },
+ {
+  "d": "2026-12-16",
+  "r": "west",
+  "town": "Billings MT",
+  "ll": [
+   45.78,
+   -108.5
+  ],
+  "t": "From three totes to thousands of toys: Billings community spreads Christmas joy",
+  "s": "What began as three totes of gently used toys has grown into the Misfit Toys giveaway, now in its third year, where Billings families pick out free toys at Canvas Church. This year local businesses chipped in gift cards and sweatshirts, and new offerings for teenagers were added.",
+  "o": "KTVQ Q2 News",
+  "u": "https://www.ktvq.com/news/from-three-totes-to-thousands-of-toys-billings-community-spreads-christmas-joy"
+ },
+ {
+  "d": "2026-12-16",
+  "r": "nation",
+  "town": "Hanalei HI",
+  "ll": [
+   22.2,
+   -159.5
+  ],
+  "t": "Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve",
+  "s": "Pierre and Pam Omidyar donated all 122 acres of their Hanalei Bay holdings on Kauai to the Hawaii Land Trust, the largest gift by appraised value the trust has received. The new Hanalei Iki Preserve protects an ancient fishpond and habitat for endangered birds.",
+  "o": "Good News Network",
+  "u": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/"
+ },
+ {
   "d": "2026-12-15",
   "r": "valley",
   "town": "Elkhart",
