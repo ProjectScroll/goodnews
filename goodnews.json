@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-17",
+  "r": "valley",
+  "town": "Elkhart",
+  "ll": [
+   41.68,
+   -85.98
+  ],
+  "t": "Unitarian Universalist Fellowship of Elkhart holds free winter market for anyone in need",
+  "s": "A church in Elkhart opened its first free winter market, with coats, clothing, shoes and gently used toys for anyone who needed them. Children picked out toys, and cookies and hot chocolate were served afterward.",
+  "o": "ABC57",
+  "u": "https://www.abc57.com/news/unitarian-universalist-fellowship-of-elkhart-holds-free-winter-market-for-anyone-in-need"
+ },
+ {
+  "d": "2026-12-17",
+  "r": "midwest",
+  "town": "Chicago",
+  "ll": [
+   41.88,
+   -87.63
+  ],
+  "t": "Kenwood student makes CPS history with Division I flag football scholarship",
+  "s": "A Kenwood senior has become the first Chicago Public Schools student to earn a Division I flag football scholarship. She is signing with Norfolk State and thanked a teacher who helped inspire her along the way.",
+  "o": "FOX 32 Chicago",
+  "u": "https://www.fox32chicago.com/video/fmc-8xwhhcbzrocbm1hk"
+ },
+ {
+  "d": "2026-12-17",
+  "r": "northeast",
+  "town": "Bar Harbor",
+  "ll": [
+   44.39,
+   -68.2
+  ],
+  "t": "MDI Hospital quilt holds stars honoring people touched by cancer",
+  "s": "Mount Desert Island Hospital is filling a new quilt at its main entrance with stars that honor people touched by cancer. Each $20 gift adds a handmade star, and the money supports palliative care at the hospital.",
+  "o": "WABI TV5",
+  "u": "https://www.wabi.tv/2026/12/15/mdi-hospital-quilt-holds-stars-honoring-people-touched-by-cancer/"
+ },
+ {
+  "d": "2026-12-17",
+  "r": "south",
+  "town": "Jonesboro AR",
+  "ll": [
+   35.84,
+   -90.7
+  ],
+  "t": "Angel Tree gifts make their way to local families",
+  "s": "Families lined up outside the Salvation Army in Jonesboro as volunteers handed out thousands of gifts donated through the Angel Tree. One volunteer said the work means a lot to her because she once struggled to buy presents for her own children.",
+  "o": "KAIT 8",
+  "u": "https://www.kait8.com/2026/12/16/angel-tree-gifts-make-their-way-local-families/"
+ },
+ {
+  "d": "2026-12-17",
+  "r": "west",
+  "town": "Middleton ID",
+  "ll": [
+   43.71,
+   -116.64
+  ],
+  "t": "Amazon driver's prayer for family captured on doorbell camera",
+  "s": "A doorbell camera in Middleton, Idaho caught an Amazon driver pausing to pray for the family at the door, and the clip has drawn hundreds of thousands of views. The homeowner, who was having a hard day, ran out to thank him but he had already moved on.",
+  "o": "KTVB (via KBTX)",
+  "u": "https://www.kbtx.com/2026/12/17/amazon-drivers-prayer-family-captured-doorbell-camera/"
+ },
+ {
+  "d": "2026-12-17",
+  "r": "nation",
+  "town": "Chicago",
+  "ll": [
+   41.88,
+   -87.63
+  ],
+  "t": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+  "s": "Philanthropist MacKenzie Scott gave Feeding America an unrestricted $1 billion, the largest gift in the hunger-relief network's history. The money will be shared among its more than 250 food banks as demand for help keeps rising.",
+  "o": "AP (via WSB-TV)",
+  "u": "https://www.wsbtv.com/news/national/mackenzie-scott/LGJV3TAYIY2MBDEQXN5WIJFPSQ/"
+ },
+ {
   "d": "2026-12-16",
   "r": "valley",
   "town": "South Bend",
