@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-19",
+  "r": "valley",
+  "town": "Buchanan",
+  "ll": [
+   41.83,
+   -86.36
+  ],
+  "t": "Holiday game invites visitors to 'light up' downtown Buchanan",
+  "s": "A new phone game sends players along Buchanan's main street to scan storefront windows and light them up on screen, nudging visitors through the shops. Local business groups chipped in a gift certificate prize, and players have until January 2 to enter.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/2026/12/17/holiday-game-invites-visitors-light-up-downtown-buchanan/"
+ },
+ {
+  "d": "2026-12-19",
+  "r": "midwest",
+  "town": "Winona MN",
+  "ll": [
+   44.05,
+   -91.64
+  ],
+  "t": "Catholic Charities Winona location expands into overnight shelter, upcoming fundraiser",
+  "s": "Winona's day shelter now stays open around the clock, with 24 beds and three meals a day for adults who need a warm place this winter. An open house and a Sponsor-a-Bed drive aim to keep the doors open all year.",
+  "o": "KTTC",
+  "u": "https://www.kttc.com/2026/12/18/catholic-charities-winona-location-expands-into-overnight-shelter-upcoming-fundraiser/"
+ },
+ {
+  "d": "2026-12-19",
+  "r": "northeast",
+  "town": "Burlington VT",
+  "ll": [
+   44.48,
+   -73.21
+  ],
+  "t": "First responders bring Santa and toys to children at UVM Medical Center",
+  "s": "Police and fire crews from around Chittenden County brought Santa and gifts to children spending the holidays in the hospital. The visit is a tradition more than fifteen years old, built on donations that responders collect for months.",
+  "o": "WCAX",
+  "u": "https://www.wcax.com/2026/12/17/first-responders-bring-santa-toys-children-uvm-medical-center/"
+ },
+ {
+  "d": "2026-12-19",
+  "r": "south",
+  "town": "Evans GA",
+  "ll": [
+   33.53,
+   -82.13
+  ],
+  "t": "Columbia County firefighters take Dream Academy kids shopping for Christmas",
+  "s": "Each child from the Dream Academy was paired with a firefighter and filled a cart at the Evans Walmart, with nothing to pay. The firefighters said they wanted to show up for the community beyond emergency calls.",
+  "o": "WRDW",
+  "u": "https://www.wrdw.com/2026/12/19/columbia-county-firefighters-take-dream-academy-kids-shopping-christmas/"
+ },
+ {
+  "d": "2026-12-19",
+  "r": "west",
+  "town": "Tooele UT",
+  "ll": [
+   40.53,
+   -112.3
+  ],
+  "t": "Tooele restaurant provides 4,800 free meals through partnership with Switchpoint",
+  "s": "Mumbai House noticed regulars coming in less often and turned its help into a standing offer of free meals at Switchpoint's kitchen. The owner cooks and delivers the dinners four evenings a week and plans to keep going as long as he can.",
+  "o": "KSL",
+  "u": "https://www.ksl.com/article/51653085/tooele-restaurant-provides-4800-free-meals-through-partnership-with-switchpoint"
+ },
+ {
+  "d": "2026-12-19",
+  "r": "nation",
+  "town": "Philadelphia PA",
+  "ll": [
+   40.04,
+   -75.17
+  ],
+  "t": "Germantown nursing home celebrates resident's 105th birthday with winter wonderland prom",
+  "s": "Staff at a Germantown care center realized Lucy Taylor had missed out on a party at 103, so they threw her a winter wonderland prom for her 105th birthday. There was a DJ, a photo booth and a catered dinner, with neighbors and city officials helping.",
+  "o": "FOX 29 Philadelphia",
+  "u": "https://www.fox29.com/news/germantown-nursing-home-celebrates-residents-105th-birthday-winter-wonderland-prom"
+ },
+ {
   "d": "2026-12-17",
   "r": "valley",
   "town": "Elkhart",
