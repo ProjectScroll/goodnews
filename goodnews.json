@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-20",
+  "r": "valley",
+  "town": "Elkhart",
+  "ll": [
+   41.68,
+   -85.98
+  ],
+  "t": "Godfrey Marine assembles 500 snack packs for Elkhart County children",
+  "s": "Employees at Godfrey Marine packed 500 snack packs for kids who may go without school meals during winter break. The packs are going to the Tolson Center, the Boys & Girls Club and other youth groups around Elkhart.",
+  "o": "WNDU 16 News Now",
+  "u": "https://www.wndu.com/2026/12/17/godfrey-marine-assembles-500-snack-packs-elkhart-county-children/"
+ },
+ {
+  "d": "2026-12-20",
+  "r": "midwest",
+  "town": "Culver IN",
+  "ll": [
+   41.22,
+   -86.42
+  ],
+  "t": "Community-wide effort in Culver to feed those in need through Christmas baskets",
+  "s": "For 28 years Marlene Mahler has led Culver's Christmas Baskets, which began with nine families and now reaches 118 households. Students, churches and first responders turn the school cafeteria into a grocery store and deliver the boxes.",
+  "o": "ABC57",
+  "u": "https://www.abc57.com/news/community-wide-effort-in-culver-to-feed-those-in-need-through-christmas-baskets"
+ },
+ {
+  "d": "2026-12-20",
+  "r": "northeast",
+  "town": "Prospect Park PA",
+  "ll": [
+   39.89,
+   -75.31
+  ],
+  "t": "Pa. Christmas carolers leave sweet surprise on neighbor's doorbell camera",
+  "s": "A Prospect Park woman checking her doorbell camera for package thieves found middle schoolers caroling on her porch, politely moving her parcels aside as they sang. She shared the video with neighbors, and the kids later sang again for a TV crew.",
+  "o": "6abc Philadelphia",
+  "u": "https://6abc.com/post/pa-christmas-carolers-leave-sweet-surprise-neighbors-doorbell-camera/20173055/"
+ },
+ {
+  "d": "2026-12-20",
+  "r": "south",
+  "town": "Houston",
+  "ll": [
+   29.76,
+   -95.37
+  ],
+  "t": "1,000 holiday meals and more: Trae Tha Truth gives back to Houston in weeks long holiday initiative",
+  "s": "Houston's Trae Tha Truth is running weeks of holiday giving, from a new school food pantry to coat and toy giveaways and a feast with 1,000 meals. He even plans to bring 40,000 pounds of snow in for a kids' celebration.",
+  "o": "KPRC Click2Houston",
+  "u": "https://www.click2houston.com/houston-life/2026/12/18/1000-holiday-meals-and-more-trae-tha-truth-gives-back-to-houston-in-weeks-long-holiday-initiative/"
+ },
+ {
+  "d": "2026-12-20",
+  "r": "west",
+  "town": "Phoenix",
+  "ll": [
+   33.45,
+   -112.07
+  ],
+  "t": "Surprise Squad brightens the holiday season for Phoenix shoppers",
+  "s": "A TV crew's Surprise Squad paid the grocery bills of shoppers at a Phoenix Fry's store, covering everything from produce to a family celebration. The gift was funded by a local dealers' group.",
+  "o": "Arizona's Family (azfamily)",
+  "u": "https://www.azfamily.com/2026/12/17/surprise-squad-brightens-holiday-season-phoenix-shoppers/"
+ },
+ {
+  "d": "2026-12-20",
+  "r": "nation",
+  "town": "Washington DC",
+  "ll": [
+   38.91,
+   -77.04
+  ],
+  "t": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
+  "s": "AmeriCorps reports that more than 83.8 million Americans, about 30.6 percent, volunteered in 2025, the highest rate in its 24 years of tracking. Points of Light hopes to double the number of volunteers by 2035.",
+  "o": "Good Good Good",
+  "u": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates"
+ },
+ {
   "d": "2026-12-19",
   "r": "valley",
   "town": "Buchanan",
