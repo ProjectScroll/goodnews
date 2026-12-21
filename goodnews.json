@@ -1,5 +1,57 @@
 [
  {
+  "d": "2026-12-21",
+  "r": "valley",
+  "town": "Edwardsburg",
+  "ll": [
+   41.8,
+   -86.08
+  ],
+  "t": "The Lights on May Street brings joy to all",
+  "s": "A family in Edwardsburg runs a free Christmas light show synced to music that neighbors tune in to on 87.9 FM from their parked cars. Chris Weber started it three years ago, and his son Conner now runs the lighting gear nightly through the holidays.",
+  "o": "ABC57",
+  "u": "https://www.abc57.com/news/6bgbCJUfWYw0qF65"
+ },
+ {
+  "d": "2026-12-21",
+  "r": "midwest",
+  "town": "Madison WI",
+  "ll": [
+   43.07,
+   -89.4
+  ],
+  "t": "2026 Gifts Of Christmas Community Celebration: Nearly 800 Children Served!",
+  "s": "A holiday celebration at The Sylvee in Madison handed out more than $53,000 in toys and gifts to nearly 800 children. Local sponsors and partners also gave away over 800 books and 45 bicycles to local youth.",
+  "o": "93.1 JAMZ",
+  "u": "https://www.madtownjamz.com/2026/12/19/gifts-of-christmas-2026/"
+ },
+ {
+  "d": "2026-12-21",
+  "r": "south",
+  "town": "Sherman TX",
+  "ll": [
+   33.64,
+   -96.61
+  ],
+  "t": "Sisters donate nearly 400 toys to Toys for Tots after winning them as arcade prizes for months",
+  "s": "Two sisters in Sherman saved up arcade-ticket prizes for six or seven months, meant first for their own family. They decided instead to give 388 toys to the Grayson County Toys for Tots drive.",
+  "o": "Gray Media (via Atlanta News First)",
+  "u": "https://www.atlantanewsfirst.com/2026/12/18/sisters-donate-nearly-400-toys-toys-tots-after-winning-them-arcade-prizes-months/"
+ },
+ {
+  "d": "2026-12-21",
+  "r": "nation",
+  "town": "Champaign IL",
+  "ll": [
+   40.12,
+   -88.24
+  ],
+  "t": "Need Holiday Cheer? U of I Students Run a Free 24-Hour Phone Hotline Taking Requests to Sing Carols",
+  "s": "Since 1960, volunteers at a University of Illinois dorm have sung requested carols live to callers on a free 24-hour line. The tradition runs through finals week and has drawn more than 16,000 requests in a busy season.",
+  "o": "AP (via WTTW News)",
+  "u": "https://news.wttw.com/node/55622"
+ },
+ {
   "d": "2026-12-20",
   "r": "valley",
   "town": "Elkhart",
