@@ -1,5 +1,70 @@
 [
  {
+  "d": "2026-12-22",
+  "r": "valley",
+  "town": "Elkhart",
+  "ll": [
+   41.68,
+   -85.98
+  ],
+  "t": "Elkhart's Tolson Center hosts fifth annual Holiday Posada",
+  "s": "The Tolson Center for Community Excellence welcomed families to its fifth Holiday Posada, a Mexican tradition that started with a handful of families and has grown to thousands of guests. Local businesses and neighbors chipped in food and candy, and more than 1,500 toys were ready for children.",
+  "o": "WVPE",
+  "u": "https://www.wvpe.org/wvpe-news/2026-12-20/elkharts-tolson-center-hosts-fifth-annual-holiday-posada"
+ },
+ {
+  "d": "2026-12-22",
+  "r": "midwest",
+  "town": "South Sioux City NE",
+  "ll": [
+   42.47,
+   -96.41
+  ],
+  "t": "Volunteers pack and deliver more than 300 “Cardinal Christmas Baskets” in Northeast Nebraska",
+  "s": "Volunteers boxed up donated canned goods and groceries and carried more than 300 holiday meal baskets to Dakota County families. Students in the South Sioux City and Homer schools gathered much of the food, continuing a tradition that has run for generations.",
+  "o": "WOWT",
+  "u": "https://www.wowt.com/2026/12/19/volunteers-pack-deliver-more-than-300-cardinal-christmas-baskets-northeast-nebraska/"
+ },
+ {
+  "d": "2026-12-22",
+  "r": "northeast",
+  "town": "Chester PA",
+  "ll": [
+   39.85,
+   -75.36
+  ],
+  "t": "Philadelphia Union welcomes Chester families for holiday brunch at Subaru Park",
+  "s": "The Philadelphia Union invited 15 Chester families to a holiday brunch at Subaru Park, with games, face painting and a visit from the team mascot. Staff had gathered wish lists from more than 30 children beforehand, so each child got personalized gifts, and parents took home holiday meal kits.",
+  "o": "FOX 29 Philadelphia",
+  "u": "https://www.fox29.com/news/philadelphia-union-welcomes-chester-families-holiday-brunch-subaru-park"
+ },
+ {
+  "d": "2026-12-22",
+  "r": "west",
+  "town": "Anchorage",
+  "ll": [
+   61.22,
+   -149.9
+  ],
+  "t": "Shop with a Cop (or firefighter, or paramedic) brings joy to children who are living in Anchorage shelters",
+  "s": "Nearly 100 children from three Anchorage shelters went holiday shopping with police officers, firefighters and volunteers at the annual event. It was the 26th year, and the first to include shelter children, each of whom got money and a gift card to buy from their own wish lists.",
+  "o": "Alaska's News Source (KTUU)",
+  "u": "https://www.alaskasnewssource.com/2026/12/19/shop-with-cop-or-firefighter-or-paramedic-brings-joy-children-who-are-living-anchorage-shelters/"
+ },
+ {
+  "d": "2026-12-22",
+  "r": "nation",
+  "town": "Canton GA",
+  "ll": [
+   34.24,
+   -84.49
+  ],
+  "t": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+  "s": "A delivery driver sang a Christmas song for a family's doorbell camera, and the clip spread so widely that the family tracked him down and gave him $5,170 raised from neighbors and strangers. One widow said watching it cheered her enough to put her holiday decorations back up.",
+  "o": "Good News Network",
+  "u": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/"
+ },
+ {
   "d": "2026-12-21",
   "r": "valley",
   "town": "Edwardsburg",
