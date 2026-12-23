@@ -1,5 +1,83 @@
 [
  {
+  "d": "2026-12-23",
+  "r": "valley",
+  "town": "South Bend",
+  "ll": [
+   41.68,
+   -86.25
+  ],
+  "t": "American Legion post helps veterans transition from homelessness",
+  "s": "American Legion Post 50 in South Bend is filling 26 totes with towels, cleaning supplies, pots, pans and other kitchen basics. The totes will go to veterans moving into permanent housing through Operation Miller's Vets, and neighbors can drop off donations at the post.",
+  "o": "WSBT",
+  "u": "https://wsbt.com/news/local/american-legion-post-50-help-veterans-transition-from-homelessness-collect-totes-millers-vets-donations-cleaning-supplies-pots-pans-kitchen-utensils-necessities-south-bend-indiana"
+ },
+ {
+  "d": "2026-12-23",
+  "r": "midwest",
+  "town": "Columbia Heights MN",
+  "ll": [
+   45.04,
+   -93.26
+  ],
+  "t": "Orders flood Minnesota pizza shops as owner pledges to donate 100% of sales to staff for holiday bonuses",
+  "s": "The owner of the Pizza Man shops in Columbia Heights and Blaine promised that a whole Monday's sales would go to his 16 employees as a holiday bonus. Customers answered with a rush of orders, including gift orders from as far away as Washington and North Carolina.",
+  "o": "FOX 9 Minneapolis-St. Paul",
+  "u": "https://www.fox9.com/news/minnesota-pizza-shop-owner-pledges-sales-for-staff-holiday-bonuses-dec-21-2026"
+ },
+ {
+  "d": "2026-12-23",
+  "r": "northeast",
+  "town": "Bronx NY",
+  "ll": [
+   40.85,
+   -73.92
+  ],
+  "t": "NYPD officer recalls going into 'dad mode' during frigid Harlem River rescue of 6-year-old",
+  "s": "A detective and an officer from the 46th Precinct answered a call about a child in the Harlem River, and the detective shed his gear and jumped in after her. With a pole from his partner and help from firefighters, the girl, a good Samaritan and the detective were all pulled from the cold water.",
+  "o": "Fox News",
+  "u": "https://foxnews.com/us/nypd-officer-recalls-going-dad-mode-during-frigid-harlem-river-rescue-6-year-old"
+ },
+ {
+  "d": "2026-12-23",
+  "r": "south",
+  "town": "Reidsville NC",
+  "ll": [
+   36.36,
+   -79.66
+  ],
+  "t": "NC server saves girl choking at Reidsville restaurant",
+  "s": "A server at a Reidsville Italian restaurant rushed to a choking girl and used the Heimlich maneuver, and the girl was breathing again in under a minute. The server, who has worked in restaurants for more than thirty years, says she learned CPR after her middle child was born early.",
+  "o": "WRAL",
+  "u": "https://www.wral.com/news/state/server-saves-girl-choking-at-reidsville-restaurant-december-2026/"
+ },
+ {
+  "d": "2026-12-23",
+  "r": "west",
+  "town": "Sandy UT",
+  "ll": [
+   40.57,
+   -111.86
+  ],
+  "t": "Retired Canyons District bus driver returns as Santa to surprise former students",
+  "s": "A retired Canyons School District bus driver climbed back onto his old route dressed as Santa and handed out candy canes to the students he used to drive. The district helped plan the visit, and he says he simply wanted to see the kids again.",
+  "o": "KSL",
+  "u": "https://www.ksl.com/article/51653666/retired-canyons-district-bus-driver-returns-as-santa-to-surprise-former-students"
+ },
+ {
+  "d": "2026-12-23",
+  "r": "nation",
+  "town": "Lima OH",
+  "ll": [
+   40.74,
+   -84.11
+  ],
+  "t": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+  "s": "Lima, Ohio, put a 2-megawatt solar array on the surface of its drinking-water reservoir, saving about 3.5 acres of land. The floating panels also cut evaporation, and the city expects them to save millions in energy costs.",
+  "o": "Good News Network",
+  "u": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/"
+ },
+ {
   "d": "2026-12-22",
   "r": "valley",
   "town": "Elkhart",
