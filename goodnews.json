@@ -14,6 +14,19 @@
  },
  {
   "d": "2026-12-24",
+  "r": "midwest",
+  "town": "Superior WI",
+  "ll": [
+   46.72,
+   -92.1
+  ],
+  "t": "Superior initiative delivers Christmas tree, gifts and dinner to 73 families",
+  "s": "A church-hosted effort called The Little Christmas Miracle grew from a $10,000 gift and help from nearly a dozen local businesses. It brought trees, dinners and presents to 73 families, reaching 358 people from Superior to Duluth, and organizers hope to grow it next year.",
+  "o": "Northern News Now (KBJR)",
+  "u": "https://www.northernnewsnow.com/2026/12/23/superior-initiative-delivers-christmas-tree-gifts-dinner-73-families/"
+ },
+ {
+  "d": "2026-12-24",
   "r": "northeast",
   "town": "Malvern PA",
   "ll": [
@@ -37,6 +50,19 @@
   "s": "This year's Centre Christmas for Kids drive brought holiday help to 296 children from 125 Cherokee County families. Firefighters shopped and delivered toys, and the mayor pitched in, in a tradition that dates back to 2001.",
   "o": "WEIS Radio",
   "u": "https://weisradio.com/2026/12/23/centre-fire-department-christmas-for-kids-2/"
+ },
+ {
+  "d": "2026-12-24",
+  "r": "west",
+  "town": "Sacramento CA",
+  "ll": [
+   38.58,
+   -121.49
+  ],
+  "t": "Thousands of Northern California kids get holiday magic from the Season of Giving",
+  "s": "About 200 volunteers helped hand out toys and bikes to roughly 2,000 children in a drive backed by United Way and local broadcasters. For one boy it meant his very first bike.",
+  "o": "CBS News Sacramento",
+  "u": "https://www.cbsnews.com/sacramento/news/northern-california-kids-holiday-magic-season-of-giving/"
  },
  {
   "d": "2026-12-24",
